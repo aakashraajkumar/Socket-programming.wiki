@@ -46,10 +46,19 @@ Admin 2048-bit RSA public and private keys for client 1 - client2. The private k
 RSA two way communication between 2 clients.
 
 **SERVER.PY**
+
 ![server py](https://github.com/aakashraajkumar/Socket-programming/assets/73184652/a881421e-c951-4ffe-b1d5-6a4e6af69349)
 
+**CLIENT.PY**
 
+![clientwenc](https://github.com/aakashraajkumar/Socket-programming/assets/73184652/17b3e47c-14ca-49de-bfb3-916ddc1de7e4)
 
+**OUTPUT**
 
+![server connection new](https://github.com/aakashraajkumar/Socket-programming/assets/73184652/657f5ffe-6bbd-485f-803f-f08283e86ffb)
+
+![client message new](https://github.com/aakashraajkumar/Socket-programming/assets/73184652/0c6c4b03-12ee-42b6-8b4e-6959e408d22e)
+
+![client2 message](https://github.com/aakashraajkumar/Socket-programming/assets/73184652/7e110367-eaea-4031-88ef-eaf080e1c648)
 
 
