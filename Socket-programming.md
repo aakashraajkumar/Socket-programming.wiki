@@ -42,7 +42,12 @@ The below image shows that the communication happens from client to server and i
 
 **PART 2**
  The client machines(client1 or client2) and Admin machines are installed in different VMs or same. All the machines are interconnected through a network switch with different IP address. The Admin runs a program that generates 2048-bit RSA public and private keys for a client that wants to communicate.
-Admin 2048-bit RSA public and private keys for client 1 - client2. The private keys are distributed to client machines, and public keys are stored
+Admin 2048-bit RSA public and private keys for client 1 - client2. The private keys are distributed to client machines, and public keys are stored in a structure in the admin machine.When client1 wants to send a message to client-2, it encrypts the message with public key of client-2.Cllient-2 decrypts the message with its private key.A similar communication pattern from client-2 to client-1 needs to be maintained.
+RSA two way communication between 2 clients.
+
+**SERVER.PY**
+![server py](https://github.com/aakashraajkumar/Socket-programming/assets/73184652/a881421e-c951-4ffe-b1d5-6a4e6af69349)
+
 
 
 
