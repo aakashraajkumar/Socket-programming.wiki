@@ -1,0 +1,40 @@
+**IP LAB EXPERIMENT - 10**
+
+For each of the following steps, describe your results, give the syntax of the command you used and where appropriate, the output produced. Include screen captures as needed in your output. Be sure to label your results carefully, organize your results in the order of steps as given here and answer each question in your report.
+
+PART 1:
+construct an asynchronous communication (chat box session) between the clients client1 & client 2.
+I have deployed two scripts client.py receives data when the invitation is accepted by server.py, which serves data by delivering the invitation to client.
+Following acceptance of the invitation, messages are exchanged between the server and client.
+
+A server script performs a sequence of functions such as socket(),bind(),listen() and accept () to communicate with client.
+
+1. Socket () - creates new socket using address family, socket type and protocol.
+
+2.bind() - bind the socket to the given address(hostname and port number pair)
+
+3.listen() - enables a server to accept connections from the clients.
+
+4.accept() - waits and accepts the connection request from the clients.
+
+A client script performs socket() and connect() to communicate with server. The description of each function used in the server script is given below:
+
+5.socket() - creates a socket using the address family, socket type and protocol.
+6.connect() - connnects to a server socket at address.
+
+**SERVER.PY**
+
+![server wo encpy](https://github.com/aakashraajkumar/Socket-programming/assets/73184652/00f03f80-3bc9-4c05-b0e1-84d0276b49ec)
+
+**CLIENT.PY**
+
+![client wo encpy](https://github.com/aakashraajkumar/Socket-programming/assets/73184652/656ccc40-6fc0-40aa-8a5a-604facc8f918)
+
+**OUTPUT**
+
+![OUTPUT SS](https://github.com/aakashraajkumar/Socket-programming/assets/73184652/34ae7699-dbc6-42b3-bf1c-836a40dfd5a7)
+
+
+
+
+
