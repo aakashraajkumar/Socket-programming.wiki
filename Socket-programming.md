@@ -34,6 +34,16 @@ A client script performs socket() and connect() to communicate with server. The 
 
 ![OUTPUT SS](https://github.com/aakashraajkumar/Socket-programming/assets/73184652/34ae7699-dbc6-42b3-bf1c-836a40dfd5a7)
 
+**Run a wireshark/TCP dump at the SPAN/promiscous network switch port and identify the communication between the communicating entities(Admin,Client-1 and Client-2)**
+
+The below image shows that the communication happens from client to server and it also show the message that has been transfered.
+
+![messaage wrkshrk](https://github.com/aakashraajkumar/Socket-programming/assets/73184652/55deb53e-f5a4-4561-9b95-664bfe2c7b68)
+
+**PART 2**
+ The client machines(client1 or client2) and Admin machines are installed in different VMs or same. All the machines are interconnected through a network switch with different IP address. The Admin runs a program that generates 2048-bit RSA public and private keys for a client that wants to communicate.
+Admin 2048-bit RSA public and private keys for client 1 - client2. The private keys are distributed to client machines, and public keys are stored
+
 
 
 
